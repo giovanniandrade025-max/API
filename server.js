@@ -32,10 +32,18 @@ const SQL_PEDIDOS = `
 
 // Confere os dados recebidos.
 function validar(dados) {
-  const obrigatorios = ['cliente', 'telefone', 'endereço', 'produto_id', 'quantidade'];
+  const obrigatorios = ['cliente', 'telefone', 'endereco', 'produto_id', 'quantidade'];
+  const nomesCorretos = {
+    clientes: 'Cliente',
+    telefone: 'Telefone',
+    endereco: 'Endereço',
+    produto_id: 'Produto',
+    quantidade: 'Quantidade'
+  };
+
   for (const campo of obrigatorios) {
     if (dados[campo] === undefined || dados[campo] === null || String(dados[campo]).trim() === '') {
-      return 'O campo "' + campo + '" é obrigatório';
+      return `O campo "${nomesCorretos[campo]}" é obrigatório.`;
     }
   }
   if (!Number.isInteger(Number(dados.quantidade)) || Number(dados.quantidade) < 1) {
