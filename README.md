@@ -35,7 +35,7 @@ Campos obrigatórios do pedido: `cliente`, `telefone`, `endereco`, `produto_id`,
 4. Estudar o funcionamento do CORS.
 
 ## Bibliotecas e referências
-express, cors e o módulo `node:sqlite`, que já vem no Node.
+Express, cors e o módulo `node:sqlite`, que já vem no Node.
 Tutorial de flexbox usado no CSS: https://css-tricks.com/snippets/css/a-guide-to-flexbox/
 Tutorial de como usar o SQLite: https://youtu.be/gERiFoFvFAE?is=FSlBH6G3lOqDihzf
 Tutorial de como iniciar um servidor com Express: https://youtu.be/YW-al0D_RGI?is=KmdFQMbcJZGVFkD9
