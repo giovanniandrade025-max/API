@@ -32,26 +32,40 @@ header h1 {
 }
 
 #mensagem {
-    max-width: 1050px;
+    box-sizing: border-box;
+    width: calc(100% - 40px);
+    max-width: 1010px;
     margin: 15px auto 0;
-    padding: 0 20px;
-    min-height: 18px;
+    padding: 12px 16px;
+    border-radius: 6px;
+    border-left: 6px solid transparent;
     font-weight: bold;
+    color: #fff;
 }
 
-.sucesso {
-    color: #2e7d32;
+#mensagem:empty {
+    display: none;
 }
 
-.erro {
-    color: #c62828;
+#mensagem.sucesso {
+    background-color: #2e7d32;
+    border-left-color: #1b5e20;
 }
 
-.container {
+#mensagem.erro {
+    background-color: #c62828;
+    border-left-color: #8e0000;
+}
+
+.conteudo {
     max-width: 1050px;
     margin: 0 auto;
     padding: 15px 20px 40px;
+}
 
+.tabela-wrapper {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
 }
 
 section {
@@ -100,6 +114,11 @@ button {
     margin-top: 10px;
 }
 
+.acoes button {
+    margin: 0 4px 0 0;
+    padding: 6px 10px;
+}
+
 .salvar {
     background-color: var(--amarelo);
     color: #fff;
@@ -127,4 +146,46 @@ td {
     padding: 10px 8px;
     white-space: nowrap;
     border-bottom: 1px solid var(--borda);
+}
+
+@media (max-width: 768px) {
+    header {
+        padding: 14px 15px;
+    }
+
+    header h1 {
+        font-size: 20px;
+    }
+
+    .conteudo {
+        padding: 10px 12px 30px;
+    }
+
+    #mensagem {
+        width: calc(100% - 24px);
+    }
+
+    section {
+        padding: 15px;
+    }
+
+    .campos {
+        grid-template-columns: 1fr;
+    }
+
+    .botoes {
+        display: flex;
+        flex-direction: column-reverse;
+        gap: 8px;
+    }
+
+    .botoes button {
+        width: 100%;
+        padding: 12px;
+    }
+
+    th, td {
+        padding: 8px 6px;
+        font-size: 13px;
+    }
 }
