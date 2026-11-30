@@ -1,8 +1,8 @@
 # Delivery Lanchonete — API própria com banco de dados
 
-**Disciplina:** Programação Web — Sistemas de Informação
-**Integrantes:** Giovanni Ramos Andrade e Raquel
-**Tema:** Delivery de lanchonete (cardápio e pedidos)
+**Disciplina:** Programação Web <br>
+**Integrantes:** Giovanni Ramos Andrade (2026004465) e Raquel Negreiros Rodrigues Duda (2026005810) <br>
+**Tema:** Delivery de lanchonete (cardápio e pedidos) <br>
 **Banco:** SQLite
 
 ## Justificativa do banco
@@ -35,7 +35,7 @@ Campos obrigatórios do pedido: `cliente`, `telefone`, `endereco`, `produto_id`,
 4. Estudar o funcionamento do CORS.
 
 ## Bibliotecas e referências
-Express, cors e o módulo `node:sqlite`, que já vem no Node.
-Tutorial de flexbox usado no CSS: https://css-tricks.com/snippets/css/a-guide-to-flexbox/
-Tutorial de como usar o SQLite: https://youtu.be/gERiFoFvFAE?is=FSlBH6G3lOqDihzf
-Tutorial de como iniciar um servidor com Express: https://youtu.be/YW-al0D_RGI?is=KmdFQMbcJZGVFkD9
+Express, cors e o módulo `node:sqlite`, que já vem no Node. <br>
+Tutorial de flexbox usado no CSS: https://css-tricks.com/snippets/css/a-guide-to-flexbox/ <br>
+Tutorial de como usar o SQLite: https://youtu.be/gERiFoFvFAE?is=FSlBH6G3lOqDihzf <br>
+Tutorial de como iniciar um servidor com Express: https://youtu.be/YW-al0D_RGI?is=KmdFQMbcJZGVFkD9 <br>
