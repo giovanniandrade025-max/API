@@ -12,44 +12,62 @@
     <header>
       <div>
         <h1>Delivery Lanchonete</h1>
-        <p>Controle de pedidos</p>
       </div>
     </header>
+    <p id="mensagem"></p>
 
     <main class="conteudo">
       <!-- FORMULARIO -->
-      <section>
-        <h2>Cadastro de pedidos</h2>
-        <form id="form">
-          <input type="hidden" id="id" />
-          <div class="campos">
-            <div>
-              <label> Cliente</label>
-              <input type="text" id="" />
-            </div>
+      <div class="container">
+        <section>
+          <h2>Cadastro de pedidos</h2>
+          <form id="form">
+            <input type="hidden" id="id" />
+            <div class="campos">
+              <div>
+                <label> Cliente</label>
+                <input type="text" id="" />
+              </div>
 
-            <div>
-              <label> Telefone</label>
-              <input type="number" id="" />
-            </div>
+              <div>
+                <label> Telefone</label>
+                <input type="number" id="" />
+              </div>
 
-            <div>
-              <label> Endereço</label>
-              <input type="text" id="" />
-            </div>
+              <div>
+                <label> Endereço</label>
+                <input type="text" id="" />
+              </div>
 
-            <div>
-              <label> Pedido</label>
-              <input type="number" id="" />
-            </div>
+              <div>
+                <label> Pedido</label>
+                <select id=""></select>
+              </div>
 
-            <div>
-              <label> Quantidade</label>
-              <input type="number" id="" />
+              <div>
+                <label> Quantidade</label>
+                <input type="number" id="" value="1" />
+              </div>
+              <div>
+                <label> Status</label>
+                <select name="" id="status">
+                  <option>Recebido</option>
+                  <option>Em preparo</option>
+                  <option>Saiu para entrega</option>
+                  <option>Entregue</option>
+                  <option>Cancelado</option>
+                </select>
+              </div>
             </div>
-          </div>
-        </form>
-      </section>
+            <div class="botoes">
+              <button type="button" class="cancelar" id="cancelar">
+                Cancelar
+              </button>
+              <button type="submit" class="salvar">Salvar</button>
+            </div>
+          </form>
+        </section>
+      </div>
       <!-- TABELA -->
       <section>
         <h2>Pedidos</h2>
@@ -71,6 +89,6 @@
         </table>
       </section>
     </main>
-    <script src="script.js"></script>
+    <script src="/produtos/script.js"></script>
   </body>
 </html>
