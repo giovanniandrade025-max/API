@@ -34,7 +34,7 @@ const SQL_PEDIDOS = `
 function validar(dados) {
   const obrigatorios = ['cliente', 'telefone', 'endereco', 'produto_id', 'quantidade'];
   const nomesCorretos = {
-    clientes: 'Cliente',
+    cliente: 'Cliente',
     telefone: 'Telefone',
     endereco: 'Endereço',
     produto_id: 'Produto',
@@ -104,7 +104,7 @@ app.delete('/api/pedidos/:id', (req, res) => {
   res.json({ mensagem: 'Pedido excluído' });
 });
 
-// Se algo der errado (ex.: JSON quebrado), responde com erro e o servidor continua de pé
+// Se algo der errado, responde com erro
 app.use((err, req, res, next) => {
   console.log(err.message);
   res.status(400).json({ erro: 'Requisição inválida' });
