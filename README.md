@@ -6,10 +6,11 @@
 **Banco:** SQLite
 
 ## Justificativa do banco
-Os dados são organizados em tabelas que se relacionam (cada pedido aponta para um produto do cardápio), então escolhemos um banco relacional.
+Os dados são organizados em tabelas que se relacionam (cada pedido aponta para um produto do cardápio), então escolhemos um banco relacional. Para esse projeto não encontramos limitações ao usar esse tipo de banco de dados.
 **Modelagem:** duas tabelas, `produtos` (id, nome, preco) e `pedidos` (id, cliente, telefone, endereco, produto_id, quantidade, status). 
 
 ## Como rodar
+Precisa da versão 22.16 em diante do Node.js
 ```bash
 npm install        # instala o express e o cors
 npm run banco      # cria o banco (banco.db) ou reseta as tabelas
